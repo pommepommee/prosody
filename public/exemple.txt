@@ -1,0 +1,5 @@
+Bonjour, comment allez-vous ? Je vais très bien ! C'est formidable...
+
+Voici un exemple de texte à annoter : il contient plusieurs ponctuations différentes ; vous pouvez ainsi tester toutes les fonctionnalités.
+
+N'est-ce pas génial ? Oui, vraiment !

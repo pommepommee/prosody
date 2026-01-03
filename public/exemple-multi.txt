@@ -1,0 +1,5 @@
+Premier texte avec des ponctuations variées. Comment ça va ? Super !
+#########
+Deuxième texte : celui-ci est différent ; il teste d'autres cas...
+#########
+Troisième et dernier texte. Est-ce que tout fonctionne bien ? Absolument !
